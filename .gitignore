@@ -1,0 +1,58 @@
+# --- Terraform ---
+# Local provider cache and modules
+**/.terraform/
+**/.terraform.tfstate.lock.info
+
+# State files (may contain secrets — never commit)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Plan output
+*.tfplan
+*.tfplan.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files (intended for local-only overrides)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI configuration
+.terraformrc
+terraform.rc
+
+# Note: .terraform.lock.hcl is intentionally NOT ignored — commit it.
+
+# --- AWS / credentials ---
+.aws/
+*.pem
+*.pub
+*.key
+
+# --- Ruby ---
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+.ruby-version
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS noise ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Logs / temp ---
+*.log
+tmp/
